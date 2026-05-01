@@ -1,4 +1,4 @@
-const socket = io('http://172.20.10.6:3000')
+const socket = io('https://super-square-back.onrender.com')
 const playeres = [];
 let player;
 let food;

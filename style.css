@@ -1,0 +1,96 @@
+main {
+  position: relative;
+}
+
+.player-me {
+    width: 17px;
+    height: 17px;
+    background-color: rgb(0, 183, 255);
+    border: 1px solid rgb(85, 85, 85);
+    position: absolute;
+}
+
+.player-other {
+    width: 17px;
+    height: 17px;
+    background-color: rgb(116, 116, 116);
+    border: 1px solid rgb(85, 85, 85);
+    position: absolute;
+}
+
+.food {
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgb(85, 85, 85);
+    border: none;
+    position: absolute;
+    border-radius: 10px;
+}
+.normal {
+    background-color: rgb(32, 190, 17);
+}
+.ice {
+    background-color: rgb(0, 255, 242);
+    animation: shadowPulseIce 2s infinite;
+}
+.field {
+    background-color: rgb(117, 75, 19);
+    animation: shadowPulseField 2s infinite;
+}
+.fire {
+    background-color: rgb(255, 94, 0);
+    animation: shadowPulseFire 2s infinite;
+}
+.anonym {
+    background-color: rgb(138, 43, 226);
+    animation: shadowPulseAnonym 2s infinite;
+}
+
+
+@keyframes shadowPulseIce {
+  0% {
+    box-shadow: 0 0 3px rgba(0, 119, 255, 0.911);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 119, 255, 0.671);
+  }
+  100% {
+    box-shadow: 0 0 3px rgba(0, 119, 255,0.836);
+  }
+}
+
+@keyframes shadowPulseField {
+  0% {
+    box-shadow: 0 0 3px rgba(117, 75, 19, 0.959);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(117, 75, 19, 0.849);
+  }
+  100% {
+    box-shadow: 0 0 3px rgba(117, 75, 19, 0.925);
+  }
+}
+
+@keyframes shadowPulseFire {
+  0% {
+    box-shadow: 0 0 3px rgba(255, 94, 0, 0.966);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(255, 94, 0,  0.671);
+  }
+  100% {
+    box-shadow: 0 0 3px rgba(255, 94, 0, 0.836);
+  }
+}
+
+@keyframes shadowPulseAnonym {
+  0% {
+    box-shadow: 0 0 3px rgba(138, 43, 226,  0.911);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(138, 43, 226,  0.671);
+  }
+  100% {
+    box-shadow: 0 0 3px rgba(138, 43, 226, 0.836);
+  }
+}
